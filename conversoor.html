@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Conversor de Unidades</title>
+  <link rel = "stylesheet" href = "styles.css" type = "text/css">
+</head>
+<body>
+
+  <h1>Conversor de Unidades</h1>
+
+  <!-- KM a Millas -->
+  <div class="converter">
+    <label>Kilómetros a Millas</label>
+    <input type="number" id="km" placeholder="Kilómetros" oninput="convertKmToMiles()">
+    <div class="result" id="milesResult"></div>
+  </div>
+
+  <!-- °F a °C -->
+  <div class="converter">
+    <label>Fahrenheit a Celsius</label>
+    <input type="number" id="f" placeholder="°Fahrenheit" oninput="convertFToC()">
+    <div class="result" id="celsiusResult"></div>
+  </div>
+
+  <!-- KG a Libras -->
+  <div class="converter">
+    <label>Kilogramos a Libras</label>
+    <input type="number" id="kg" placeholder="Kilogramos" oninput="convertKgToLb()">
+    <div class="result" id="lbResult"></div>
+  </div>
+
+  <!-- 1 dL a cm³ -->
+  <div class="converter">
+    <label>Decilitros a Centímetros Cúbicos</label>
+    <input type="number" id="dl" placeholder="Decilitros" oninput="convertDlToCm3()">
+    <div class="result" id="cm3Result"></div>
+  </div>
+
+  <script src = "main.js">
+  </script>
+
+</body>
+</html>
